@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="description" content="韩政耀的学术申请主页，聚焦测控、嵌入式系统、FPGA 与智能制造方向。">
+    <title>韩政耀 | Academic Profile</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">韩政耀</a>
+      <nav aria-label="页面导航">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow">Academic profile for graduate admission</p>
+          <h1 id="hero-title">韩政耀</h1>
+          <p class="lead">
+            电子科技大学自动化工程学院测控技术与仪器专业本科生，关注 AI 大模型、嵌入式系统、通信与精密测量方向。
+          </p>
+          <p class="lead-en">
+            Undergraduate student in Measurement & Control Technology and Instrumentation at UESTC, with hands-on experience in FPGA-based signal processing and industrial motion control.
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="assets/han-zhengyao-cv-redacted.html" download>下载脱敏 CV</a>
+            <a class="button" href="#projects">查看项目</a>
+            <a class="button" href="mailto:2177792324@qq.com">邮件联系</a>
+          </div>
+          <dl class="quick-facts" aria-label="基础信息">
+            <div>
+              <dt>School</dt>
+              <dd>电子科技大学 · 自动化工程学院</dd>
+            </div>
+            <div>
+              <dt>Major</dt>
+              <dd>测控技术与仪器</dd>
+            </div>
+            <div>
+              <dt>GPA / Rank</dt>
+              <dd>3.97 / 4.0 · 专业前 10%</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="portrait">
+          <img src="assets/portrait.jpg" alt="韩政耀证件照">
+          <figcaption>UESTC · Automation Engineering</figcaption>
+        </figure>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="eyebrow">Research Interests</p>
+          <h2 id="research-title">研究兴趣</h2>
+        </div>
+        <div class="interest-grid">
+          <article>
+            <h3>精密测量与信号处理</h3>
+            <p>围绕传感器信号采集、频率与相位估计、数字下变频和滤波算法，关注稳定、实时、可落地的测量系统设计。</p>
+          </article>
+          <article>
+            <h3>嵌入式与 FPGA 系统</h3>
+            <p>具备 Verilog RTL 编码、功能仿真、板级调试和资源约束下算法实现经验，熟悉 Vivado、Quartus 等开发流程。</p>
+          </article>
+          <article>
+            <h3>智能制造与运动控制</h3>
+            <p>关注 PLC 程序架构、多轴同步、伺服参数整定、张力闭环控制和工业现场联调，理解控制理论到工程实现的完整链路。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Projects</p>
+          <h2 id="projects-title">重点项目</h2>
+        </div>
+
+        <article class="project">
+          <div class="project-main">
+            <p class="project-meta">2024.09 - 至今 · FPGA 设计负责人</p>
+            <h3>基于 QCM 技术的信号采集与分析系统</h3>
+            <p>
+              面向石英晶体微天平传感器的高精度频率测量需求，负责 FPGA 端信号链路设计与调试，实现从采样预处理到频率/相位解算的实时处理流程。
+            </p>
+            <ul class="compact-list">
+              <li>完成系统架构设计、Verilog RTL 编码、功能仿真验证与板级调试。</li>
+              <li>基于 DDS、混频、FIR 低通滤波与 CORDIC 算法实现实时相位/频率解算。</li>
+              <li>采用粗测频 + DDC 精测频 + 块平均方案，在实时性、精度和硬件资源之间进行工程权衡。</li>
+            </ul>
+            <div class="tag-row" aria-label="项目关键词">
+              <span>FPGA</span>
+              <span>Verilog HDL</span>
+              <span>DDS / DDC</span>
+              <span>CORDIC</span>
+              <span>Signal Processing</span>
+            </div>
+          </div>
+          <figure class="project-media">
+            <img src="assets/fpga-frequency-system.svg" alt="FPGA 高精度频率测量系统框图">
+            <figcaption>Frequency measurement pipeline</figcaption>
+          </figure>
+        </article>
+
+        <article class="project">
+          <div class="project-main">
+            <p class="project-meta">2025.06 · 西部赛区一等奖</p>
+            <h3>第十九届“西门子杯”中国智能制造挑战赛 · 离散行业运动控制</h3>
+            <p>
+              基于 S7-1500 PLC 与 SINAMICS S120 多轴伺服平台，完成圆盘多轴同步与物料卷绕张力控制等典型离散制造任务。
+            </p>
+            <ul class="compact-list">
+              <li>负责 PLC 控制程序架构与核心运动控制功能块编写，覆盖回零、点动、定位、速度控制、电子齿轮/凸轮同步。</li>
+              <li>配置 S120 驱动参数、PROFINET 通信报文、HMI 画面与报警管理，完成多轴联调。</li>
+              <li>参与张力闭环 PID、增益调度优化与 Trace 波形分析，并整理工程方案与答辩材料。</li>
+            </ul>
+            <div class="tag-row" aria-label="项目关键词">
+              <span>S7-1500</span>
+              <span>SINAMICS S120</span>
+              <span>TIA Portal V18</span>
+              <span>Motion Control</span>
+              <span>PID</span>
+            </div>
+          </div>
+          <figure class="award-media">
+            <img src="assets/cimc-award.png" alt="西门子杯中国智能制造挑战赛一等奖证书">
+            <figcaption>CIMC regional first prize</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="awards" class="section split-section" aria-labelledby="awards-title">
+        <div class="section-heading">
+          <p class="eyebrow">Awards & Highlights</p>
+          <h2 id="awards-title">成果与亮点</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <time>2025</time>
+            <h3>中国智能制造挑战赛西部赛区一等奖</h3>
+            <p>在离散行业运动控制方向中完成工业控制系统设计、调试、优化与方案表达。</p>
+          </article>
+          <article>
+            <time>2024 - Present</time>
+            <h3>学院科研育人攀登计划</h3>
+            <p>负责 QCM 信号采集与分析系统的 FPGA 频率测量核心模块。</p>
+          </article>
+          <article>
+            <time>2026 Expected</time>
+            <h3>全国大学生智能汽车竞赛备赛</h3>
+            <p>围绕智能车感知、控制与嵌入式实时系统持续训练。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section two-column" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">教育背景</h2>
+        </div>
+        <div class="text-block">
+          <h3>电子科技大学 · 自动化工程学院</h3>
+          <p>测控技术与仪器，本科在读。GPA 3.97 / 4.0，专业排名前 10%。</p>
+          <p>核心课程包括信号与系统、电路分析与电子线路、数字逻辑设计及应用、传感器原理与应用、电子测量原理、控制工程基础、数字信号处理。</p>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">技术能力</h2>
+        </div>
+        <div class="skill-columns">
+          <div>
+            <h3>编程与硬件描述</h3>
+            <p>C / C++ / Verilog HDL / SCL / LAD</p>
+          </div>
+          <div>
+            <h3>FPGA 与嵌入式</h3>
+            <p>Vivado / Quartus / STM32 / RTL 编码 / 功能仿真 / 板级调试</p>
+          </div>
+          <div>
+            <h3>工业控制</h3>
+            <p>TIA Portal V18 / S7-1500 PLC / SINAMICS S120 / WinCC / Startdrive</p>
+          </div>
+          <div>
+            <h3>工程工具</h3>
+            <p>Altium Designer / 嘉立创 EDA / Qt Creator / Trace 分析</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">联系与材料</h2>
+          <p>
+            欢迎围绕精密测量、嵌入式系统、FPGA 信号处理、智能制造与运动控制方向交流。出于弱公开页面的隐私控制，本页仅保留邮件入口与脱敏 CV。
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:2177792324@qq.com">2177792324@qq.com</a>
+          <a class="button" href="assets/han-zhengyao-cv-redacted.html" download>下载脱敏 CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 韩政耀. This page is intended for academic application review.</p>
+    </footer>
+  </body>
+</html>

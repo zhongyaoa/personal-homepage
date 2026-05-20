@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>韩政耀 - 脱敏 CV</title>
+    <style>
+      :root {
+        --ink: #151a20;
+        --muted: #5b6470;
+        --line: #d8dee6;
+        --accent: #245d82;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: #f5f7f9;
+        font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
+        line-height: 1.62;
+      }
+      main {
+        width: min(860px, calc(100% - 32px));
+        margin: 28px auto;
+        padding: 42px;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 18px;
+        margin-bottom: 24px;
+      }
+      h1, h2, h3, p { margin-top: 0; }
+      h1 { margin-bottom: 8px; font-size: 2.2rem; line-height: 1.1; }
+      h2 {
+        margin: 26px 0 12px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid var(--line);
+        color: var(--accent);
+        font-size: 1.08rem;
+      }
+      h3 { margin-bottom: 5px; font-size: 1rem; }
+      .meta, .muted { color: var(--muted); }
+      .contact { text-align: right; white-space: nowrap; }
+      ul { margin: 8px 0 0; padding-left: 1.2rem; }
+      li + li { margin-top: 5px; }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 8px;
+      }
+      .tags span {
+        border: 1px solid var(--line);
+        padding: 2px 7px;
+        border-radius: 999px;
+        color: var(--accent);
+        font-size: 0.86rem;
+      }
+      @media print {
+        body { background: #fff; }
+        main { width: 100%; margin: 0; border: 0; padding: 0; }
+        a { color: inherit; text-decoration: none; }
+      }
+      @media (max-width: 640px) {
+        main { padding: 26px; }
+        header, .row { flex-direction: column; }
+        .contact { text-align: left; white-space: normal; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>韩政耀</h1>
+          <p class="meta">电子科技大学 · 自动化工程学院 · 测控技术与仪器</p>
+          <p class="meta">意向方向：AI 大模型 / 嵌入式系统 / 通信与测量</p>
+        </div>
+        <div class="contact">
+          <p>Email: <a href="mailto:2177792324@qq.com">2177792324@qq.com</a></p>
+          <p class="muted">Academic application CV</p>
+        </div>
+      </header>
+
+      <section>
+        <h2>教育背景</h2>
+        <div class="row">
+          <div>
+            <h3>电子科技大学，本科在读</h3>
+            <p class="muted">测控技术与仪器</p>
+          </div>
+          <p class="muted">2023.09 - 至今</p>
+        </div>
+        <p>GPA：3.97 / 4.0；专业排名：前 10%。英语水平：CET-4 583，CET-6 494。</p>
+        <p>核心课程：信号与系统、电路分析与电子线路、数字逻辑设计及应用、传感器原理与应用、电子测量原理、控制工程基础、数字信号处理。</p>
+      </section>
+
+      <section>
+        <h2>科研与项目经历</h2>
+        <div class="row">
+          <h3>学院科研育人攀登计划：基于 QCM 技术的信号采集与分析系统</h3>
+          <p class="muted">2024.09 - 至今</p>
+        </div>
+        <p class="muted">角色：FPGA 设计负责人</p>
+        <ul>
+          <li>面向 QCM 传感器高精度频率测量需求，搭建信号采集与数据分析系统。</li>
+          <li>完成 FPGA 系统架构设计、Verilog RTL 编码、功能仿真验证及板级调试。</li>
+          <li>基于 DDS、混频、FIR 低通滤波与 CORDIC 算法实现实时相位/频率解算。</li>
+        </ul>
+
+        <div class="row">
+          <h3>“西门子杯”中国智能制造挑战赛：离散行业运动控制方向</h3>
+          <p class="muted">2025.06</p>
+        </div>
+        <p class="muted">成果：西部赛区一等奖</p>
+        <ul>
+          <li>基于 S7-1500 PLC 与 SINAMICS S120 多轴伺服平台，实现圆盘多轴同步与物料卷绕张力控制任务。</li>
+          <li>负责 PLC 控制程序架构与核心运动控制功能块编写，完成回零、点动、定位、速度控制、电子齿轮/凸轮同步等功能联调。</li>
+          <li>参与张力闭环 PID、增益调度优化与 Trace 波形分析，并整理工程方案文档与答辩材料。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>专业技能</h2>
+        <div class="tags">
+          <span>C / C++</span>
+          <span>Verilog HDL</span>
+          <span>SCL / LAD</span>
+          <span>Vivado</span>
+          <span>Quartus</span>
+          <span>STM32</span>
+          <span>TIA Portal V18</span>
+          <span>S7-1500 PLC</span>
+          <span>SINAMICS S120</span>
+          <span>WinCC</span>
+          <span>Altium Designer</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>自我评价</h2>
+        <p>好学精进，对技术有持续热情与好奇心；乐于挑战跨领域研究课题，具备持续投入科研训练的主动性。</p>
+      </section>
+    </main>
+  </body>
+</html>

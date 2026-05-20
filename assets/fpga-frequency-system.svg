@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="1750" viewBox="0 0 2800 1750">
+  <defs>
+    <marker id="arrowSignal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse"><path d="M 1.2 1.4 L 8.2 5 L 1.2 8.6 z" fill="#1565c0" /></marker>
+    <marker id="arrowCtrl" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse"><path d="M 1.2 1.4 L 8.2 5 L 1.2 8.6 z" fill="#2e7d32" /></marker>
+    <marker id="arrowResult" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse"><path d="M 1.2 1.4 L 8.2 5 L 1.2 8.6 z" fill="#ef6c00" /></marker>
+    <marker id="arrowNet" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse"><path d="M 1.2 1.4 L 8.2 5 L 1.2 8.6 z" fill="#5e35b1" /></marker>
+    <marker id="arrowAux" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse"><path d="M 1.2 1.4 L 8.2 5 L 1.2 8.6 z" fill="#607d8b" /></marker>
+    <style>
+      .title { font: 700 34px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #102027; }
+      .subtitle { font: 16px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #455a64; }
+      .region-title { font: 700 20px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #263238; }
+      .box-title { font: 700 17px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #102027; }
+      .box-text { font: 14px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #37474f; }
+      .small { font: 12px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #546e7a; }
+      .tiny { font: 11px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #607d8b; }
+      .region-clock { fill: #fff8e1; stroke: #ffb300; stroke-width: 2; rx: 16; }
+      .region-dsp { fill: #e3f2fd; stroke: #1e88e5; stroke-width: 2; rx: 16; }
+      .region-coarse { fill: #e8f5e9; stroke: #43a047; stroke-width: 2; rx: 16; }
+      .region-cdc { fill: #fce4ec; stroke: #d81b60; stroke-width: 2; rx: 16; }
+      .region-net { fill: #ede7f6; stroke: #5e35b1; stroke-width: 2; rx: 16; }
+      .region-ext { fill: #f5f5f5; stroke: #78909c; stroke-width: 2; rx: 16; }
+      .legend { fill: #ffffff; stroke: #90a4ae; stroke-width: 1.6; rx: 14; }
+      .box { fill: #ffffff; stroke: #455a64; stroke-width: 1.6; rx: 10; }
+      .box-dsp { fill: #ffffff; stroke: #1976d2; stroke-width: 1.8; rx: 10; }
+      .box-coarse { fill: #ffffff; stroke: #2e7d32; stroke-width: 1.8; rx: 10; }
+      .box-cdc { fill: #ffffff; stroke: #c2185b; stroke-width: 1.8; rx: 10; }
+      .box-net { fill: #ffffff; stroke: #512da8; stroke-width: 1.8; rx: 10; }
+      .box-hot { fill: #fff3e0; stroke: #ef6c00; stroke-width: 2.3; rx: 10; }
+      .note-title { font: 700 16px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #546e7a; }
+      .note-text { font: 14px "Microsoft YaHei", "Segoe UI", Arial, sans-serif; fill: #607d8b; }
+      .note-line { stroke: #b0bec5; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+      .signal { stroke: #1565c0; stroke-width: 2.6; fill: none; marker-end: url(#arrowSignal); stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
+      .ctrl { stroke: #2e7d32; stroke-width: 2.6; fill: none; marker-end: url(#arrowCtrl); stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
+      .result { stroke: #ef6c00; stroke-width: 2.8; fill: none; marker-end: url(#arrowResult); stroke-linecap: round; stroke-linejoin: round; opacity: 0.94; }
+      .net { stroke: #5e35b1; stroke-width: 2.8; fill: none; marker-end: url(#arrowNet); stroke-linecap: round; stroke-linejoin: round; opacity: 0.92; }
+      .aux { stroke: #607d8b; stroke-width: 2.1; stroke-dasharray: 8 6; fill: none; marker-end: url(#arrowAux); stroke-linecap: round; stroke-linejoin: round; opacity: 0.74; }
+      .clock { stroke: #607d8b; stroke-width: 2.1; stroke-dasharray: 8 6; fill: none; marker-end: url(#arrowAux); stroke-linecap: round; stroke-linejoin: round; opacity: 0.74; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="2800" height="1750" fill="#ffffff" />
+  <text x="60" y="58" class="title">FPGA 高精度频率测量系统详细框图</text>
+  <text x="60" y="90" class="subtitle">Vivado 2024.2 | Artix-7 xc7a35tfgg484-2 | 顶层 climb_upper | 粗测频 + DDC 相位差精测频 + 块平均 + UDP 输出</text>
+
+  <!-- Legend -->
+  <rect x="1940" y="125" width="810" height="160" class="legend" />
+  <text x="1965" y="158" class="region-title">箭头图例</text>
+  <path d="M1980 190 L2070 190" class="signal" /><text x="2090" y="196" class="box-text">蓝色实线：25M 采样信号 / DSP 数据流</text>
+  <path d="M1980 225 L2070 225" class="ctrl" /><text x="2090" y="231" class="box-text">绿色实线：粗测频结果 / 控制与配置</text>
+  <path d="M2380 190 L2470 190" class="result" /><text x="2490" y="196" class="box-text">橙色实线：频率结果 / 打包数据</text>
+  <path d="M2380 225 L2470 225" class="net" /><text x="2490" y="231" class="box-text">紫色实线：以太网协议 / GMII-RGMII</text>
+  <path d="M1980 260 L2070 260" class="aux" /><text x="2090" y="266" class="box-text">灰色虚线：时钟、复位、调试或辅助连接</text>
+
+  <!-- Regions -->
+  <rect x="40" y="150" width="260" height="1450" class="region-ext" />
+  <text x="62" y="184" class="region-title">外部输入</text>
+
+  <rect x="340" y="130" width="1560" height="155" class="region-clock" />
+  <text x="362" y="164" class="region-title">时钟与复位管理</text>
+
+  <rect x="340" y="320" width="1560" height="820" class="region-dsp" />
+  <text x="362" y="354" class="region-title">clk_25M 域：采样预处理、DDC、相位差精测频</text>
+
+  <rect x="340" y="1180" width="1150" height="420" class="region-coarse" />
+  <text x="362" y="1214" class="region-title">clk_100M 域：粗测频链路</text>
+
+  <rect x="1530" y="1180" width="370" height="420" class="region-cdc" />
+  <text x="1552" y="1214" class="region-title">结果打包与跨时钟 FIFO</text>
+
+  <rect x="1940" y="320" width="810" height="1280" class="region-net" />
+  <text x="1962" y="354" class="region-title">GMII/RGMII 域：以太网协议栈</text>
+
+  <!-- External boxes -->
+  <rect x="75" y="225" width="190" height="70" class="box" />
+  <text x="170" y="254" text-anchor="middle" class="box-title">sys_clk</text>
+  <text x="170" y="278" text-anchor="middle" class="box-text">50 MHz 晶振</text>
+
+  <rect x="75" y="345" width="190" height="70" class="box" />
+  <text x="170" y="374" text-anchor="middle" class="box-title">sys_rst_n</text>
+  <text x="170" y="398" text-anchor="middle" class="box-text">低有效复位</text>
+
+  <rect x="75" y="485" width="190" height="96" class="box" />
+  <text x="170" y="518" text-anchor="middle" class="box-title">AD 输入</text>
+  <text x="170" y="544" text-anchor="middle" class="box-text">ad_data[7:0]</text>
+  <text x="170" y="566" text-anchor="middle" class="box-text">ad_otr / ad_clk</text>
+
+  <rect x="75" y="650" width="190" height="78" class="box" />
+  <text x="170" y="681" text-anchor="middle" class="box-title">粗测频按键</text>
+  <text x="170" y="706" text-anchor="middle" class="box-text">freq_rough_key_in</text>
+
+  <text x="82" y="958" class="note-title">说明：讲图顺序</text>
+  <path d="M82 972 L252 972" class="note-line" />
+  <text x="82" y="1001" class="note-text">1. AD 采样进入 FPGA</text>
+  <text x="82" y="1029" class="note-text">2. 粗测频提供范围</text>
+  <text x="82" y="1057" class="note-text">3. DDC 提取相位</text>
+  <text x="82" y="1085" class="note-text">4. 相位差得到频偏</text>
+  <text x="82" y="1113" class="note-text">5. UDP 输出结果</text>
+
+  <!-- Clock boxes -->
+  <rect x="380" y="184" width="210" height="72" class="box-hot" />
+  <text x="485" y="213" text-anchor="middle" class="box-title">clk_wiz_0 PLL</text>
+  <text x="485" y="238" text-anchor="middle" class="box-text">50M -> 25/100/200M</text>
+
+  <rect x="660" y="172" width="150" height="60" class="box" />
+  <text x="735" y="198" text-anchor="middle" class="box-title">clk_25M</text>
+  <text x="735" y="219" text-anchor="middle" class="small">DSP / AD / DDC</text>
+
+  <rect x="850" y="172" width="150" height="60" class="box" />
+  <text x="925" y="198" text-anchor="middle" class="box-title">clk_100M</text>
+  <text x="925" y="219" text-anchor="middle" class="small">粗测频计数</text>
+
+  <rect x="1040" y="172" width="150" height="60" class="box" />
+  <text x="1115" y="198" text-anchor="middle" class="box-title">clk_200M</text>
+  <text x="1115" y="219" text-anchor="middle" class="small">IDELAY 参考</text>
+
+  <rect x="1230" y="172" width="230" height="60" class="box" />
+  <text x="1345" y="198" text-anchor="middle" class="box-title">sys_rst_n &amp; locked</text>
+  <text x="1345" y="219" text-anchor="middle" class="small">模块内部复位</text>
+
+  <!-- DSP boxes -->
+  <rect x="380" y="430" width="220" height="96" class="box-dsp" />
+  <text x="490" y="462" text-anchor="middle" class="box-title">removeDC</text>
+  <text x="490" y="488" text-anchor="middle" class="box-text">AD 无符号采样</text>
+  <text x="490" y="512" text-anchor="middle" class="box-text">减 128 去直流</text>
+
+  <rect x="650" y="430" width="220" height="96" class="box-hot" />
+  <text x="760" y="462" text-anchor="middle" class="box-title">testedsignal_sin</text>
+  <text x="760" y="488" text-anchor="middle" class="box-text">8-bit 有符号信号</text>
+  <text x="760" y="512" text-anchor="middle" class="box-text">粗测频 / DDC 分叉</text>
+
+  <rect x="380" y="585" width="220" height="72" class="box-dsp" />
+  <text x="490" y="615" text-anchor="middle" class="box-title">dds_compiler_0</text>
+  <text x="490" y="640" text-anchor="middle" class="box-text">测试信号 DDS</text>
+
+  <rect x="910" y="365" width="250" height="96" class="box-dsp" />
+  <text x="1035" y="397" text-anchor="middle" class="box-title">LO_signal_generator</text>
+  <text x="1035" y="423" text-anchor="middle" class="box-text">由粗频率生成 fre_word</text>
+  <text x="1035" y="447" text-anchor="middle" class="small">fre_word = f粗 * 2^32 / 25M</text>
+
+  <rect x="1220" y="365" width="220" height="96" class="box-dsp" />
+  <text x="1330" y="397" text-anchor="middle" class="box-title">dds_compiler_1</text>
+  <text x="1330" y="423" text-anchor="middle" class="box-text">16-bit 本振输出</text>
+  <text x="1330" y="447" text-anchor="middle" class="small">sin[15:8] / cos[7:0]</text>
+
+  <rect x="910" y="565" width="190" height="78" class="box-dsp" />
+  <text x="1005" y="595" text-anchor="middle" class="box-title">Mixer Q</text>
+  <text x="1005" y="620" text-anchor="middle" class="box-text">signal x LO_sin</text>
+
+  <rect x="910" y="705" width="190" height="78" class="box-dsp" />
+  <text x="1005" y="735" text-anchor="middle" class="box-title">Mixer I</text>
+  <text x="1005" y="760" text-anchor="middle" class="box-text">signal x LO_cos</text>
+
+  <rect x="1145" y="565" width="190" height="78" class="box-dsp" />
+  <text x="1240" y="595" text-anchor="middle" class="box-title">FIR Q</text>
+  <text x="1240" y="620" text-anchor="middle" class="box-text">低通滤波</text>
+
+  <rect x="1145" y="705" width="190" height="78" class="box-dsp" />
+  <text x="1240" y="735" text-anchor="middle" class="box-title">FIR I</text>
+  <text x="1240" y="760" text-anchor="middle" class="box-text">低通滤波</text>
+
+  <rect x="1380" y="632" width="190" height="96" class="box-dsp" />
+  <text x="1475" y="664" text-anchor="middle" class="box-title">cordic_0</text>
+  <text x="1475" y="690" text-anchor="middle" class="box-text">Q/I -> phase</text>
+  <text x="1475" y="714" text-anchor="middle" class="small">cordic_phase[23:0]</text>
+
+  <rect x="1605" y="632" width="210" height="96" class="box-dsp" />
+  <text x="1710" y="664" text-anchor="middle" class="box-title">phase_differential</text>
+  <text x="1710" y="690" text-anchor="middle" class="box-text">相邻采样相位差</text>
+  <text x="1710" y="714" text-anchor="middle" class="small">phase_diff_valid</text>
+
+  <rect x="1605" y="810" width="210" height="104" class="box-hot" />
+  <text x="1710" y="842" text-anchor="middle" class="box-title">frequency_calculator</text>
+  <text x="1710" y="868" text-anchor="middle" class="box-text">相位差 -> 频偏</text>
+  <text x="1710" y="892" text-anchor="middle" class="box-text">融合粗频率</text>
+
+  <rect x="1605" y="970" width="210" height="92" class="box-hot" />
+  <text x="1710" y="1002" text-anchor="middle" class="box-title">block_average</text>
+  <text x="1710" y="1028" text-anchor="middle" class="box-text">2^18 点块平均</text>
+  <text x="1710" y="1051" text-anchor="middle" class="small">约 10.5 ms @25M</text>
+
+  <rect x="1605" y="1076" width="210" height="54" class="box-hot" />
+  <text x="1710" y="1098" text-anchor="middle" class="box-title">offset_avg[47:0]</text>
+  <text x="1710" y="1118" text-anchor="middle" class="small">单位 mHz</text>
+
+  <!-- Coarse boxes -->
+  <rect x="380" y="1290" width="225" height="88" class="box-coarse" />
+  <text x="492" y="1322" text-anchor="middle" class="box-title">sine_to_square</text>
+  <text x="492" y="1348" text-anchor="middle" class="box-text">阈值 + 迟滞整形</text>
+  <text x="492" y="1371" text-anchor="middle" class="small">25M 信号同步到 100M</text>
+
+  <rect x="380" y="1435" width="225" height="72" class="box-coarse" />
+  <text x="492" y="1465" text-anchor="middle" class="box-title">key_debounce</text>
+  <text x="492" y="1490" text-anchor="middle" class="box-text">粗测频启动脉冲</text>
+
+  <rect x="675" y="1310" width="225" height="94" class="box-hot" />
+  <text x="787" y="1342" text-anchor="middle" class="box-title">cymometer</text>
+  <text x="787" y="1368" text-anchor="middle" class="box-text">CLK_FS = 100 MHz</text>
+  <text x="787" y="1392" text-anchor="middle" class="box-text">门控计数粗测频</text>
+
+  <rect x="970" y="1310" width="225" height="94" class="box-coarse" />
+  <text x="1082" y="1342" text-anchor="middle" class="box-title">freq_rough</text>
+  <text x="1082" y="1368" text-anchor="middle" class="box-text">measure_done 更新</text>
+  <text x="1082" y="1392" text-anchor="middle" class="box-text">32-bit 粗频率</text>
+
+  <rect x="1245" y="1310" width="205" height="94" class="box-coarse" />
+  <text x="1347" y="1342" text-anchor="middle" class="box-title">freq_rough_sync</text>
+  <text x="1347" y="1368" text-anchor="middle" class="box-text">每 bit 两级同步</text>
+  <text x="1347" y="1392" text-anchor="middle" class="small">100M -> 25M</text>
+
+  <!-- Packet and CDC boxes -->
+  <rect x="1558" y="1232" width="310" height="64" class="box-cdc" />
+  <text x="1713" y="1258" text-anchor="middle" class="box-title">freq_rough_25M</text>
+  <text x="1713" y="1281" text-anchor="middle" class="box-text">精测频链路的粗频率基准</text>
+
+  <rect x="1558" y="1330" width="310" height="104" class="box-hot" />
+  <text x="1713" y="1362" text-anchor="middle" class="box-title">frequency_packet[95:0]</text>
+  <text x="1713" y="1388" text-anchor="middle" class="box-text">[95:48] 平均频偏 mHz</text>
+  <text x="1713" y="1412" text-anchor="middle" class="box-text">[47:0] 最终频率 mHz</text>
+
+  <rect x="1558" y="1462" width="310" height="62" class="box-cdc" />
+  <text x="1713" y="1487" text-anchor="middle" class="box-title">datapackage_reg</text>
+  <text x="1713" y="1510" text-anchor="middle" class="box-text">25M 域打拍后写 FIFO</text>
+
+  <rect x="1558" y="1542" width="310" height="48" class="box-hot" />
+  <text x="1713" y="1573" text-anchor="middle" class="box-title">async_fifo_2048x96b</text>
+
+  <!-- Ethernet boxes -->
+  <rect x="1990" y="420" width="240" height="90" class="box-net" />
+  <text x="2110" y="452" text-anchor="middle" class="box-title">tx_start_cnt</text>
+  <text x="2110" y="478" text-anchor="middle" class="box-text">5,000,000 周期</text>
+  <text x="2110" y="501" text-anchor="middle" class="small">约 0.04 s @125M</text>
+
+  <rect x="1990" y="560" width="240" height="80" class="box-net" />
+  <text x="2110" y="592" text-anchor="middle" class="box-title">udp</text>
+  <text x="2110" y="618" text-anchor="middle" class="box-text">12-byte 频率数据</text>
+
+  <rect x="1990" y="705" width="240" height="80" class="box-net" />
+  <text x="2110" y="737" text-anchor="middle" class="box-title">icmp</text>
+  <text x="2110" y="763" text-anchor="middle" class="box-text">Ping Echo</text>
+
+  <rect x="1990" y="850" width="240" height="80" class="box-net" />
+  <text x="2110" y="882" text-anchor="middle" class="box-title">arp</text>
+  <text x="2110" y="908" text-anchor="middle" class="box-text">请求 / 响应</text>
+
+  <rect x="1990" y="1020" width="240" height="82" class="box-net" />
+  <text x="2110" y="1052" text-anchor="middle" class="box-title">tx_data[95:0]</text>
+  <text x="2110" y="1078" text-anchor="middle" class="box-text">FIFO 读出待发送数据</text>
+
+  <rect x="2300" y="655" width="245" height="132" class="box-hot" />
+  <text x="2422" y="687" text-anchor="middle" class="box-title">eth_ctrl</text>
+  <text x="2422" y="713" text-anchor="middle" class="box-text">协议仲裁</text>
+  <text x="2422" y="737" text-anchor="middle" class="box-text">ARP > UDP > ICMP</text>
+  <text x="2422" y="761" text-anchor="middle" class="small">输出 gmii_txd / gmii_tx_en</text>
+
+  <rect x="2300" y="880" width="245" height="100" class="box-net" />
+  <text x="2422" y="912" text-anchor="middle" class="box-title">gmii_to_rgmii</text>
+  <text x="2422" y="938" text-anchor="middle" class="box-text">GMII 与 RGMII 桥接</text>
+  <text x="2422" y="962" text-anchor="middle" class="small">clk_200M IDELAY参考</text>
+
+  <rect x="2580" y="890" width="135" height="80" class="box" />
+  <text x="2647" y="923" text-anchor="middle" class="box-title">RGMII PHY</text>
+  <text x="2647" y="949" text-anchor="middle" class="box-text">板级网口</text>
+
+  <text x="1990" y="1284" class="note-title">说明：网络参数</text>
+  <path d="M1990 1298 L2180 1298" class="note-line" />
+  <text x="1990" y="1327" class="note-text">Board MAC：00:11:22:33:44:55</text>
+  <text x="1990" y="1354" class="note-text">Board IP：192.168.1.10</text>
+  <text x="1990" y="1381" class="note-text">Destination IP：192.168.1.102</text>
+
+  <!-- Curved arrows: clocks and reset -->
+  <path d="M265 260 C300 248, 338 230, 380 220" class="aux" />
+  <path d="M590 220 C620 170, 645 145, 690 145" class="clock" />
+  <path d="M690 145 L1115 145" class="clock" />
+  <path d="M735 145 L735 172" class="clock" />
+  <path d="M925 145 L925 172" class="clock" />
+  <path d="M1115 145 L1115 172" class="clock" />
+  <path d="M265 380 C560 318, 1020 296, 1345 232" class="aux" />
+
+  <!-- Curved arrows: main sampled signal -->
+  <path d="M265 533 C305 520, 335 495, 380 478" class="signal" />
+  <path d="M600 478 L650 478" class="signal" />
+  <path d="M600 621 C625 612, 638 550, 650 512" class="aux" />
+  <path d="M870 478 C910 515, 870 575, 910 604" class="signal" />
+  <path d="M870 492 C948 565, 838 703, 910 744" class="signal" />
+  <path d="M1100 604 L1145 604" class="signal" />
+  <path d="M1100 744 L1145 744" class="signal" />
+  <path d="M1335 604 C1360 610, 1364 648, 1380 666" class="signal" />
+  <path d="M1335 744 C1364 742, 1360 716, 1380 706" class="signal" />
+  <path d="M1570 680 L1605 680" class="signal" />
+
+  <!-- Curved arrows: LO generation -->
+  <path d="M1160 413 L1220 413" class="ctrl" />
+  <path d="M1440 413 C1550 480, 1250 540, 1005 565" class="ctrl" />
+  <path d="M1440 430 C1600 575, 1260 705, 1005 705" class="ctrl" />
+
+  <!-- Curved arrows: phase and result path -->
+  <path d="M1710 728 C1736 760, 1736 784, 1710 810" class="result" />
+  <path d="M1710 914 C1738 935, 1738 950, 1710 970" class="result" />
+  <path d="M1710 1062 L1710 1076" class="result" />
+  <path d="M1710 1130 C1650 1205, 1648 1268, 1713 1330" class="result" />
+  <path d="M1713 1434 L1713 1462" class="result" />
+  <path d="M1713 1524 L1713 1542" class="result" />
+
+  <!-- Curved arrows: coarse chain -->
+  <path d="M760 526 C830 780, 650 1110, 492 1290" class="signal" />
+  <path d="M265 689 C365 875, 292 1300, 380 1471" class="ctrl" />
+  <path d="M605 1334 L675 1334" class="ctrl" />
+  <path d="M605 1471 C664 1450, 610 1395, 675 1388" class="ctrl" />
+  <path d="M900 1357 L970 1357" class="ctrl" />
+  <path d="M1195 1357 L1245 1357" class="ctrl" />
+  <path d="M1450 1357 C1502 1358, 1518 1280, 1558 1264" class="ctrl" />
+
+  <!-- Curved arrows: coarse frequency reused in DSP -->
+  <path d="M1868 1264 C1970 1030, 1880 470, 1440 330 C1265 295, 1065 318, 1035 365" class="ctrl" />
+  <path d="M1868 1264 C1960 1110, 1935 905, 1815 858" class="ctrl" />
+  <path d="M1868 1264 C1930 1308, 1922 1354, 1868 1368" class="result" />
+
+  <!-- Curved arrows: Ethernet path -->
+  <path d="M1868 1566 C1975 1480, 1875 1160, 1990 1061" class="result" />
+  <path d="M2230 1061 C2325 986, 2250 790, 2300 722" class="result" />
+  <path d="M2110 510 L2110 560" class="net" />
+  <path d="M2230 600 C2276 616, 2268 672, 2300 696" class="net" />
+  <path d="M2230 745 L2300 722" class="net" />
+  <path d="M2230 890 C2290 858, 2255 776, 2300 748" class="net" />
+  <path d="M2422 787 C2450 820, 2450 852, 2422 880" class="net" />
+  <path d="M2545 930 L2580 930" class="net" />
+
+  <!-- ILA debug IP -->
+  <rect x="380" y="1010" width="280" height="92" class="box-dsp" />
+  <text x="520" y="1040" text-anchor="middle" class="box-title">ila_0</text>
+  <text x="520" y="1066" text-anchor="middle" class="box-text">在线逻辑分析仪</text>
+  <text x="520" y="1089" text-anchor="middle" class="small">观察频率、相位、FIR输出</text>
+  <path d="M1605 1103 C1240 1152, 860 1130, 660 1070" class="aux" />
+  <!-- Timing note -->
+  <text x="760" y="1038" class="note-title">说明：测量输出节奏</text>
+  <path d="M760 1052 L980 1052" class="note-line" />
+  <text x="760" y="1078" class="note-text">块平均每约 10.5 ms 产生一次有效平均频偏</text>
+  <text x="760" y="1101" class="note-text">UDP 定时发送最近写入 FIFO 的 96-bit 结果</text>
+</svg>
+
+
+
+
+
+
